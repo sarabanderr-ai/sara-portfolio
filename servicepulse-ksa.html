@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ServicePulse KSA | Sara Alshammari</title>
+<meta name="description" content="ServicePulse KSA: a SQL and Power BI data analytics case study on service requests, bottlenecks and SLA compliance, using synthetic data.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/project.css">
+</head>
+<body>
+<canvas id="bgCanvas"></canvas>
+
+<header>
+  <nav>
+    <a href="../index.html#home" class="logo">SA</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#home">Home</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#education">Education</a></li>
+      <li><a href="../index.html#skills">Skills</a></li>
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+  </nav>
+</header>
+
+<main>
+  <div class="container narrow">
+    <a class="back-link" href="../index.html#projects"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> Back to projects</a>
+    <h1 class="page-title">ServicePulse KSA</h1>
+    <p class="page-lead">A data analytics case study focused on analyzing service requests, monitoring performance, and identifying operational bottlenecks through SQL and interactive Power BI dashboards.</p>
+    <ul class="tag-row page-tags" aria-label="Technologies"><li class="tag">SQL</li><li class="tag">PostgreSQL</li><li class="tag">Microsoft Power BI</li></ul>
+
+    <div class="note"><strong>Portfolio case study.</strong> All data in this project is synthetic and represents a fictional shared services center. It does not come from a real organization.</div>
+
+    <section class="block">
+      <h2>Project overview</h2>
+      <p>The project works through the service request data of a fictional shared services center: preparing and analyzing the data, defining 10 KPIs, and presenting the results in a Power BI report with four dashboard pages.</p>
+      <p>The dataset is synthetic and contains more than 10,000 service requests across four departments and eight request types.</p>
+      <dl class="facts" style="margin-top:20px">
+        <div class="fact"><dt>Service requests</dt><dd>10,000+</dd></div>
+        <div class="fact"><dt>Departments</dt><dd>4</dd></div>
+        <div class="fact"><dt>Request types</dt><dd>8</dd></div>
+        <div class="fact"><dt>KPIs</dt><dd>10</dd></div>
+        <div class="fact"><dt>Dashboard pages</dt><dd>4</dd></div>
+      </dl>
+    </section>
+
+    <section class="block">
+      <h2>Project purpose</h2>
+      <ul class="check-list"><li>Analyze and prepare the service request data.</li><li>Measure processing time for service requests.</li><li>Monitor SLA compliance.</li><li>Analyze the backlog of open requests.</li><li>Identify operational bottlenecks.</li><li>Assess the quality of the data.</li></ul>
+    </section>
+
+    <section class="block">
+      <h2>Problem statement</h2>
+      <p>A shared services center handles a steady flow of requests across several departments. To manage that work, a team needs to see how long requests take to process, whether service targets (SLAs) are being met, how much work is waiting in the backlog, and where requests get stuck. This project explores those questions on a fictional center.</p>
+    </section>
+
+    <section class="block">
+      <h2>Tools &amp; technologies</h2>
+      <ul class="tag-row"><li class="tag">SQL</li><li class="tag">PostgreSQL</li><li class="tag">Microsoft Power BI</li></ul>
+    </section>
+
+    <section class="block">
+      <h2>Key features</h2>
+      <ul class="check-list"><li>Data analysis and preparation.</li><li>Development of 10 Key Performance Indicators (KPIs).</li><li>Service request processing time analysis.</li><li>SLA compliance monitoring.</li><li>Backlog analysis.</li><li>Identification of operational bottlenecks.</li><li>Data quality assessment.</li></ul>
+      <p style="margin-top:14px">The Power BI report has four pages: Executive Overview, Bottleneck Analysis, Backlog &amp; SLA, and Data Quality.</p>
+    </section>
+
+    <section class="block">
+      <h2>Screenshots</h2>
+      <div class="gallery gallery-dash">
+      <figure class="shot" data-base="../assets/images/servicepulse/executive-overview" data-alt="Power BI dashboard page: Executive Overview">
+        <div class="shot-frame"><span>Screenshot coming soon</span></div>
+        <figcaption><strong>Executive Overview</strong></figcaption>
+      </figure>
+      <figure class="shot" data-base="../assets/images/servicepulse/bottleneck-analysis" data-alt="Power BI dashboard page: Bottleneck Analysis">
+        <div class="shot-frame"><span>Screenshot coming soon</span></div>
+        <figcaption><strong>Bottleneck Analysis</strong></figcaption>
+      </figure>
+      <figure class="shot" data-base="../assets/images/servicepulse/backlog-sla" data-alt="Power BI dashboard page: Backlog and SLA">
+        <div class="shot-frame"><span>Screenshot coming soon</span></div>
+        <figcaption><strong>Backlog & SLA</strong></figcaption>
+      </figure>
+      <figure class="shot" data-base="../assets/images/servicepulse/data-quality" data-alt="Power BI dashboard page: Data Quality">
+        <div class="shot-frame"><span>Screenshot coming soon</span></div>
+        <figcaption><strong>Data Quality</strong></figcaption>
+      </figure>
+      </div>
+      <p class="gallery-hint">Select a screenshot to view it larger.</p>
+    </section>
+
+    <section class="block">
+      <h2>Results &amp; outcomes</h2>
+      <p>Figures shown in the dashboards for the synthetic dataset (November 2025 to October 2026):</p>
+      <ul class="check-list"><li>About 10K requests were received and about 8K completed, leaving an open backlog of about 2K.</li><li>SLA compliance for closed requests is 70.3%, with 1,690 overdue open requests.</li><li>Month-end open backlog and overdue open requests both rise steadily across the period.</li><li>Intake has the longest average stage duration (210 hours) but a median of 13 hours. The report notes that averages include requests not yet completed, so medians better reflect a typical visit, and that observed delays do not establish causation.</li><li>All 8 data quality checks passed.</li></ul>
+      <p style="margin-top:14px">These figures describe synthetic data and are not real operational results.</p>
+    </section>
+
+    <div class="back-row">
+      <a class="btn btn-primary" href="../index.html#projects"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#03101f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg> Back to portfolio</a>
+    </div>
+  </div>
+</main>
+
+<footer>
+  &copy; <span id="year"></span> Sara Alshammari. All rights reserved.
+</footer>
+
+<script src="../assets/project.js"></script>
+</body>
+</html>
